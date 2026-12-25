@@ -1,0 +1,177 @@
+{
+  "constituency": "196-Ambegaon, Pune district, Maharashtra",
+  "election": "Maharashtra Legislative Assembly 2024",
+  "total_booths": 346,
+  "total_electors": 314885,
+  "evm_valid_votes": 219585,
+  "evm_nota_votes": 1146,
+  "booths_won_dilip": 170,
+  "booths_won_devdatta": 173,
+  "booths_with_votes": 345,
+  "zero_vote_booths": [
+    "283"
+  ],
+  "booths_tied": 2,
+  "classification_counts": {
+    "Swing / Competitive": 119,
+    "Strong - Dilip": 73,
+    "Strong - Devdatta": 56,
+    "Lean - Devdatta": 51,
+    "Lean - Dilip": 46,
+    "No votes recorded": 1
+  },
+  "swing_booths": 119,
+  "swing_booth_votes_polled": 79356,
+  "swing_booth_share_of_votes_pct": 36.0,
+  "booths_margin_under_50_votes": 103,
+  "booths_margin_under_100_votes": 185,
+  "evm_margin_dilip_minus_devdatta": 1661,
+  "postal_margin_dilip_minus_devdatta": -138,
+  "final_margin": 1523,
+  "others_total_votes": 9105,
+  "nota_total_votes": 1157,
+  "largest_booth_votes_polled": 1121,
+  "median_booth_votes_polled": 638.5,
+  "top_priority_booths": [
+    {
+      "booth_no": "292",
+      "lead_votes": -9,
+      "lead_pct": -0.81,
+      "total_votes_polled": 1109,
+      "priority_score": 94.9
+    },
+    {
+      "booth_no": "267",
+      "lead_votes": -8,
+      "lead_pct": -0.82,
+      "total_votes_polled": 976,
+      "priority_score": 93.4
+    },
+    {
+      "booth_no": "338",
+      "lead_votes": -12,
+      "lead_pct": -1.15,
+      "total_votes_polled": 1052,
+      "priority_score": 92.4
+    },
+    {
+      "booth_no": "30",
+      "lead_votes": 8,
+      "lead_pct": 0.86,
+      "total_votes_polled": 929,
+      "priority_score": 91.3
+    },
+    {
+      "booth_no": "291",
+      "lead_votes": -9,
+      "lead_pct": -1.0,
+      "total_votes_polled": 906,
+      "priority_score": 89.3
+    },
+    {
+      "booth_no": "129",
+      "lead_votes": -9,
+      "lead_pct": -1.03,
+      "total_votes_polled": 873,
+      "priority_score": 88.1
+    },
+    {
+      "booth_no": "262",
+      "lead_votes": -13,
+      "lead_pct": -1.44,
+      "total_votes_polled": 909,
+      "priority_score": 87.0
+    },
+    {
+      "booth_no": "120",
+      "lead_votes": 0,
+      "lead_pct": 0.0,
+      "total_votes_polled": 736,
+      "priority_score": 86.6
+    },
+    {
+      "booth_no": "145",
+      "lead_votes": -10,
+      "lead_pct": -1.19,
+      "total_votes_polled": 850,
+      "priority_score": 86.2
+    },
+    {
+      "booth_no": "137",
+      "lead_votes": -16,
+      "lead_pct": -1.75,
+      "total_votes_polled": 917,
+      "priority_score": 85.4
+    },
+    {
+      "booth_no": "216",
+      "lead_votes": 17,
+      "lead_pct": 1.84,
+      "total_votes_polled": 927,
+      "priority_score": 85.0
+    },
+    {
+      "booth_no": "337",
+      "lead_votes": 16,
+      "lead_pct": 1.77,
+      "total_votes_polled": 909,
+      "priority_score": 85.0
+    },
+    {
+      "booth_no": "220",
+      "lead_votes": 3,
+      "lead_pct": 0.41,
+      "total_votes_polled": 743,
+      "priority_score": 84.8
+    },
+    {
+      "booth_no": "248",
+      "lead_votes": -3,
+      "lead_pct": -0.41,
+      "total_votes_polled": 742,
+      "priority_score": 84.6
+    },
+    {
+      "booth_no": "118",
+      "lead_votes": -30,
+      "lead_pct": -2.7,
+      "total_votes_polled": 1111,
+      "priority_score": 83.7
+    },
+    {
+      "booth_no": "272",
+      "lead_votes": 3,
+      "lead_pct": 0.44,
+      "total_votes_polled": 683,
+      "priority_score": 80.6
+    },
+    {
+      "booth_no": "265",
+      "lead_votes": 24,
+      "lead_pct": 2.62,
+      "total_votes_polled": 928,
+      "priority_score": 80.5
+    },
+    {
+      "booth_no": "339",
+      "lead_votes": -5,
+      "lead_pct": -0.71,
+      "total_votes_polled": 703,
+      "priority_score": 80.5
+    },
+    {
+      "booth_no": "221",
+      "lead_votes": -30,
+      "lead_pct": -3.09,
+      "total_votes_polled": 976,
+      "priority_score": 79.8
+    },
+    {
+      "booth_no": "39",
+      "lead_votes": 10,
+      "lead_pct": 1.35,
+      "total_votes_polled": 743,
+      "priority_score": 79.2
+    }
+  ]
+}
